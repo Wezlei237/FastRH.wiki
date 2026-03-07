@@ -26,7 +26,7 @@ Quando o sistema processar a jornada
 Então o sistema deve registrar um domingo trabalhado
 E adicionar uma folga compensatória ao funcionário
 
-##RF3: Registro de faltas
+## RF3: Registro de faltas
 
  Classificação: Funcional
 
@@ -35,7 +35,7 @@ O sistema deve permitir ao usuário registrar faltas de funcionários.
 Referências:
 HdU2 RdN6
 
-##RF4: Registro de adiantamento salarial
+## RF4: Registro de adiantamento salarial
 
 Classificação: Funcional
 
@@ -50,7 +50,7 @@ Quando inserir um valor de adiantamento
 Então o sistema deve salvar o adiantamento no histórico financeiro
 
 
-##RF5: Registro de comissões
+## RF5: Registro de comissões
 
 Classificação: Funcional
 
