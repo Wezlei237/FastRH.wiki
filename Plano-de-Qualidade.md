@@ -8,7 +8,7 @@
 <h2>1. Índice de Atributos de Qualidade</h2>
 <h3>1.1 Atributos Selecionados e Justificativas</h3>
 <hr>
-<h4>✅ Funcionalidade (Functional Suitability)</h4>
+<h4>Funcionalidade (Functional Suitability)</h4>
 <p><strong>Justificativa:</strong> O FastRH executa operações críticas de RH — importação de planilhas, cálculo de horas extras, controle de folgas e comissões. Qualquer falha funcional impacta diretamente a folha de pagamento dos funcionários. É o atributo mais prioritário do sistema.</p>
 
 Subcaracterística | Meta / Critério Mensurável
@@ -91,7 +91,7 @@ Adequação funcional | Importação aceita corretamente arquivos .xls e .xlsx c
 
 ---
 
-#### ✅ Funcionalidade (Functional Suitability)
+#### Funcionalidade (Functional Suitability)
 
 **Justificativa:** O FastRH executa operações críticas de RH — importação de planilhas, cálculo de horas extras, controle de folgas e comissões. Qualquer falha funcional impacta diretamente a folha de pagamento dos funcionários. É o atributo mais prioritário do sistema.
 
@@ -103,7 +103,7 @@ Adequação funcional | Importação aceita corretamente arquivos .xls e .xlsx c
 
 ---
 
-#### ✅ Confiabilidade (Reliability)
+#### Confiabilidade (Reliability)
 
 **Justificativa:** O sistema processa dados sensíveis de jornada e pagamento. Falhas ou perda de dados podem gerar inconsistências trabalhistas e financeiras, tornando a confiabilidade um requisito essencial.
 
@@ -115,7 +115,7 @@ Adequação funcional | Importação aceita corretamente arquivos .xls e .xlsx c
 
 ---
 
-#### ✅ Usabilidade (Usability)
+#### Usabilidade (Usability)
 
 **Justificativa:** O público-alvo são profissionais de RH, não necessariamente técnicos. A interface deve ser simples o suficiente para que o usuário consiga importar planilhas, registrar faltas e adiantamentos sem necessidade de treinamento extenso.
 
@@ -127,7 +127,7 @@ Adequação funcional | Importação aceita corretamente arquivos .xls e .xlsx c
 
 ---
 
-#### ✅ Manutenibilidade (Maintainability)
+#### Manutenibilidade (Maintainability)
 
 **Justificativa:** Por ser um projeto acadêmico em desenvolvimento contínuo, o código precisa ser legível e modular para facilitar a adição de novas funcionalidades (ex.: novos tipos de cálculo) sem retrabalho excessivo.
 
@@ -139,7 +139,7 @@ Adequação funcional | Importação aceita corretamente arquivos .xls e .xlsx c
 
 ---
 
-#### ✅ Segurança (Security)
+#### Segurança (Security)
 
 **Justificativa:** O sistema manipula dados pessoais e financeiros de funcionários (salário, adiantamentos, jornada). Mesmo em contexto acadêmico, é necessário controle mínimo de acesso para proteger essas informações.
 
@@ -272,7 +272,7 @@ Os métodos abaixo são reconhecidos como boas práticas profissionais, mas não
 <h2>1. Índice de Atributos de Qualidade</h2>
 <h3>1.1 Atributos Selecionados e Justificativas</h3>
 <hr>
-<h4>✅ Funcionalidade (Functional Suitability)</h4>
+<h4>Funcionalidade (Functional Suitability)</h4>
 <p><strong>Justificativa:</strong> O FastRH executa operações críticas de RH — importação de planilhas, cálculo de horas extras, controle de folgas e comissões. Qualquer falha funcional impacta diretamente a folha de pagamento dos funcionários. É o atributo mais prioritário do sistema.</p>
 
 Subcaracterística | Meta / Critério Mensurável
@@ -355,7 +355,7 @@ Adequação funcional | Importação aceita corretamente arquivos .xls e .xlsx c
 
 ---
 
-#### ✅ Funcionalidade (Functional Suitability)
+#### Funcionalidade (Functional Suitability)
 
 **Justificativa:** O FastRH executa operações críticas de RH — importação de planilhas, cálculo de horas extras, controle de folgas e comissões. Qualquer falha funcional impacta diretamente a folha de pagamento dos funcionários. É o atributo mais prioritário do sistema.
 
@@ -367,7 +367,7 @@ Adequação funcional | Importação aceita corretamente arquivos .xls e .xlsx c
 
 ---
 
-#### ✅ Confiabilidade (Reliability)
+#### Confiabilidade (Reliability)
 
 **Justificativa:** O sistema processa dados sensíveis de jornada e pagamento. Falhas ou perda de dados podem gerar inconsistências trabalhistas e financeiras, tornando a confiabilidade um requisito essencial.
 
@@ -379,7 +379,7 @@ Adequação funcional | Importação aceita corretamente arquivos .xls e .xlsx c
 
 ---
 
-#### ✅ Usabilidade (Usability)
+#### Usabilidade (Usability)
 
 **Justificativa:** O público-alvo são profissionais de RH, não necessariamente técnicos. A interface deve ser simples o suficiente para que o usuário consiga importar planilhas, registrar faltas e adiantamentos sem necessidade de treinamento extenso.
 
@@ -391,7 +391,7 @@ Adequação funcional | Importação aceita corretamente arquivos .xls e .xlsx c
 
 ---
 
-#### ✅ Manutenibilidade (Maintainability)
+#### Manutenibilidade (Maintainability)
 
 **Justificativa:** Por ser um projeto acadêmico em desenvolvimento contínuo, o código precisa ser legível e modular para facilitar a adição de novas funcionalidades (ex.: novos tipos de cálculo) sem retrabalho excessivo.
 
@@ -403,7 +403,7 @@ Adequação funcional | Importação aceita corretamente arquivos .xls e .xlsx c
 
 ---
 
-#### ✅ Segurança (Security)
+#### Segurança (Security)
 
 **Justificativa:** O sistema manipula dados pessoais e financeiros de funcionários (salário, adiantamentos, jornada). Mesmo em contexto acadêmico, é necessário controle mínimo de acesso para proteger essas informações.
 
