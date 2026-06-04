@@ -44,3 +44,5 @@ Modo de falha controlado: Operações não ficam registradas.
 ## CR8 – Teste de associação de funcionários
 
 Descrição do teste: Importar registros de vários funcionários com nomes semelhantes e validar a associação correta dos dados.
+
+Modo de falha controlado: Dados importados para funcionário errado.
