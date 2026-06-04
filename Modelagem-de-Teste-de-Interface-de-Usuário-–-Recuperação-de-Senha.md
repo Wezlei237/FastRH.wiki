@@ -1,0 +1,66 @@
+<html>
+<body>
+<!--StartFragment--><h2><span>Funcionalidade Testada</span></h2><p class="isSelectedEnd"><span>Tela de Recuperação de Senha</span></p><h2><span>Técnica Utilizada</span></h2><p class="isSelectedEnd"><span>Particionamento de Equivalência</span></p><h2><span>Partições de Equivalência</span></h2>
+ID | Partição | Resultado Esperado
+-- | -- | --
+P1 | Campo e-mail vazio | Exibir mensagem de campo obrigatório
+P2 | E-mail em formato inválido | Exibir mensagem de e-mail inválido
+P3 | E-mail não cadastrado | Exibir mensagem de usuário não encontrado
+P4 | E-mail válido e cadastrado | Enviar link de recuperação
+
+<h2><span>Casos de Teste</span></h2><h3><span>CT01 – Campo vazio</span></h3><p class="isSelectedEnd"><strong><span>Entrada:</span></strong></p><ul data-spread="false"><li><span>E-mail: vazio</span></li></ul><p class="isSelectedEnd"><strong><span>Resultado esperado:</span></strong></p><p class="isSelectedEnd"><span>Sistema deve solicitar o preenchimento do campo.</span></p><h3><span>CT02 – E-mail inválido</span></h3><p class="isSelectedEnd"><strong><span>Entrada:</span></strong></p><ul data-spread="false"><li><span>E-mail: usuarioemail.com</span></li></ul><p class="isSelectedEnd"><strong><span>Resultado esperado:</span></strong></p><p class="isSelectedEnd"><span>Sistema deve exibir mensagem de e-mail inválido.</span></p><h3><span>CT03 – Usuário inexistente</span></h3><p class="isSelectedEnd"><strong><span>Entrada:</span></strong></p><ul data-spread="false"><li><span>E-mail: </span><a href="mailto:naocadastrado@fastrh.com"><span>naocadastrado@fastrh.com</span></a></li></ul><p class="isSelectedEnd"><strong><span>Resultado esperado:</span></strong></p><p class="isSelectedEnd"><span>Sistema deve informar que o usuário não foi encontrado.</span></p><h3><span>CT04 – E-mail válido</span></h3><p class="isSelectedEnd"><strong><span>Entrada:</span></strong></p><ul data-spread="false"><li><span>E-mail: </span><a href="mailto:usuario@fastrh.com"><span>usuario@fastrh.com</span></a></li></ul><p class="isSelectedEnd"><strong><span>Resultado esperado:</span></strong></p><p><span>Sistema deve informar que o link de recuperação foi enviado com sucesso.</span></p><!--EndFragment-->
+</body>
+</html>Funcionalidade Testada
+
+Tela de Recuperação de Senha
+
+Técnica Utilizada
+
+Particionamento de Equivalência
+
+Partições de Equivalência
+ID	Partição	Resultado Esperado
+P1	Campo e-mail vazio	Exibir mensagem de campo obrigatório
+P2	E-mail em formato inválido	Exibir mensagem de e-mail inválido
+P3	E-mail não cadastrado	Exibir mensagem de usuário não encontrado
+P4	E-mail válido e cadastrado	Enviar link de recuperação
+Casos de Teste
+CT01 – Campo vazio
+
+Entrada:
+
+E-mail: vazio
+
+Resultado esperado:
+
+Sistema deve solicitar o preenchimento do campo.
+
+CT02 – E-mail inválido
+
+Entrada:
+
+E-mail: usuarioemail.com
+
+Resultado esperado:
+
+Sistema deve exibir mensagem de e-mail inválido.
+
+CT03 – Usuário inexistente
+
+Entrada:
+
+E-mail: [naocadastrado@fastrh.com](mailto:naocadastrado@fastrh.com)
+
+Resultado esperado:
+
+Sistema deve informar que o usuário não foi encontrado.
+
+CT04 – E-mail válido
+
+Entrada:
+
+E-mail: [usuario@fastrh.com](mailto:usuario@fastrh.com)
+
+Resultado esperado:
+
+Sistema deve informar que o link de recuperação foi enviado com sucesso.
