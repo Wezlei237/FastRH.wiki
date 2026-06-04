@@ -111,7 +111,9 @@
     <th>140</th>
   </tr>
 </table>
-# Matriz de Risco (Severidade × Ocorrência)
+
+**# Matriz de Risco (Severidade × Ocorrência)**
+
 Alto Risco (RPN ≥ 150)
 Sistema aceita planilha com estrutura incorreta (160)
 Horas extras calculadas incorretamente (160)
