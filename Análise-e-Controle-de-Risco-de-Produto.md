@@ -1,1 +1,17 @@
-Placeholder
+<table>
+  <tr>
+    <th>Nome</th>
+    <th>Idade</th>
+    <th>Profissão</th>
+  </tr>
+  <tr>
+    <th>Ana</th>
+    <td>28</td>
+    <td>Engenheira</td>
+  </tr>
+  <tr>
+    <th>Bruno</th>
+    <td>34</td>
+    <td>Designer</td>
+  </tr>
+</table>
