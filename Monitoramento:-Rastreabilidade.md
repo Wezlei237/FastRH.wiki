@@ -92,34 +92,21 @@
         </tr>
     </thead>
     <tbody>
-        <tr>
-            <td>T1</td>
-            <td>Importação de planilha válida de jornada</td>
-        </tr>
-        <tr>
-            <td>T2</td>
-            <td>Importação de planilha válida de vendas</td>
-        </tr>
-        <tr>
-            <td>T3</td>
-            <td>Registro automático de folga após trabalho em domingo</td>
-        </tr>
-        <tr>
-            <td>T4</td>
-            <td>Registro de falta justificada</td>
-        </tr>
-        <tr>
-            <td>T5</td>
-            <td>Registro de falta injustificada</td>
-        </tr>
-        <tr>
-            <td>T6</td>
-            <td>Registro de adiantamento salarial</td>
-        </tr>
-        <tr>
-            <td>T7</td>
-            <td>Cálculo de comissão após importação</td>
-        </tr>
+        <tr><td>T1</td><td>Importação de planilha de jornada válida (.xls)</td></tr>
+        <tr><td>T2</td><td>Importação de planilha de jornada válida (.xlsx)</td></tr>
+        <tr><td>T3</td><td>Importação de planilha de vendas válida</td></tr>
+        <tr><td>T4</td><td>Cálculo correto de horas trabalhadas</td></tr>
+        <tr><td>T5</td><td>Cálculo correto de horas extras</td></tr>
+        <tr><td>T6</td><td>Cálculo correto de horas faltantes</td></tr>
+        <tr><td>T7</td><td>Identificação automática de domingo trabalhado</td></tr>
+        <tr><td>T8</td><td>Geração automática de folga compensatória</td></tr>
+        <tr><td>T9</td><td>Consulta do saldo de folgas</td></tr>
+        <tr><td>T10</td><td>Registro de falta justificada</td></tr>
+        <tr><td>T11</td><td>Registro de falta injustificada</td></tr>
+        <tr><td>T12</td><td>Registro de adiantamento salarial dentro do limite</td></tr>
+        <tr><td>T13</td><td>Registro manual de comissão</td></tr>
+        <tr><td>T14</td><td>Importação de comissão via planilha</td></tr>
+        <tr><td>T15</td><td>Consulta do histórico de operações</td></tr>
     </tbody>
 </table>
 <h2>Testes de Controle de Falha</h2>
@@ -129,48 +116,84 @@
         <tr>
             <th>ID</th>
             <th>Descrição</th>
+            <th>Modo de Falha Relacionado</th>
         </tr>
     </thead>
     <tbody>
         <tr>
             <td>TF1</td>
-            <td>Importar planilha com colunas inválidas</td>
+            <td>Importar planilha sem coluna "Nome do Funcionário"</td>
+            <td>F1</td>
         </tr>
         <tr>
             <td>TF2</td>
-            <td>Verificar associação correta de funcionários</td>
+            <td>Importar planilha sem coluna "Data"</td>
+            <td>F15</td>
         </tr>
         <tr>
             <td>TF3</td>
-            <td>Validar cálculo de horas extras</td>
+            <td>Importar planilha com formato inválido (.pdf)</td>
+            <td>F11</td>
         </tr>
         <tr>
             <td>TF4</td>
-            <td>Validar identificação de domingos</td>
+            <td>Verificar associação incorreta de funcionário</td>
+            <td>F2</td>
         </tr>
         <tr>
             <td>TF5</td>
-            <td>Validar atualização do saldo de folgas</td>
+            <td>Validar cálculo incorreto de horas extras</td>
+            <td>F3</td>
         </tr>
         <tr>
             <td>TF6</td>
-            <td>Validar funcionário selecionado para faltas</td>
+            <td>Validar cálculo incorreto de horas faltantes</td>
+            <td>F12</td>
         </tr>
         <tr>
             <td>TF7</td>
-            <td>Validar limite de 10% para adiantamento</td>
+            <td>Validar falha na identificação de domingo</td>
+            <td>F13</td>
         </tr>
         <tr>
             <td>TF8</td>
-            <td>Validar cálculo de comissão</td>
+            <td>Validar falha na geração de folga compensatória</td>
+            <td>F4</td>
         </tr>
         <tr>
             <td>TF9</td>
-            <td>Validar registro no histórico</td>
+            <td>Validar erro na atualização do saldo de folgas</td>
+            <td>F5</td>
         </tr>
         <tr>
             <td>TF10</td>
-            <td>Validar atualização das informações exibidas</td>
+            <td>Registrar falta para funcionário incorreto</td>
+            <td>F6</td>
+        </tr>
+        <tr>
+            <td>TF11</td>
+            <td>Registrar adiantamento acima de 10% do salário</td>
+            <td>F7</td>
+        </tr>
+        <tr>
+            <td>TF12</td>
+            <td>Validar cálculo incorreto de comissão</td>
+            <td>F8</td>
+        </tr>
+        <tr>
+            <td>TF13</td>
+            <td>Validar perda de registros do histórico</td>
+            <td>F9</td>
+        </tr>
+        <tr>
+            <td>TF14</td>
+            <td>Validar exibição de informações desatualizadas</td>
+            <td>F10</td>
+        </tr>
+        <tr>
+            <td>TF15</td>
+            <td>Validar duplicação de registros após importação</td>
+            <td>F14</td>
         </tr>
     </tbody>
 </table>
@@ -195,50 +218,74 @@
             <th>F8</th>
             <th>F9</th>
             <th>F10</th>
+            <th>F11</th>
+            <th>F12</th>
+            <th>F13</th>
+            <th>F14</th>
+            <th>F15</th>
         </tr>
     </thead>
     <tbody>
-        <tr>
-            <td>T1</td>
-            <td>C</td><td>-</td><td>-</td><td>-</td><td>-</td>
-            <td>-</td><td>-</td><td>-</td><td>-</td><td>-</td>
-            <td>-</td><td>-</td><td>-</td><td>-</td><td>-</td>
-        </tr>
-        <tr>
-            <td>T2</td>
-            <td>A</td><td>-</td><td>-</td><td>-</td><td>P</td>
-            <td>-</td><td>-</td><td>-</td><td>-</td><td>-</td>
-            <td>-</td><td>-</td><td>-</td><td>-</td><td>-</td>
-        </tr>
-        <tr>
-            <td>T3</td>
-            <td>-</td><td>R</td><td>-</td><td>-</td><td>-</td>
-            <td>-</td><td>-</td><td>-</td><td>P</td><td>P</td>
-            <td>-</td><td>-</td><td>-</td><td>-</td><td>-</td>
-        </tr>
-        <tr>
-            <td>T4</td>
-            <td>-</td><td>-</td><td>P</td><td>-</td><td>-</td>
-            <td>-</td><td>-</td><td>-</td><td>-</td><td>-</td>
-            <td>P</td><td>-</td><td>-</td><td>-</td><td>-</td>
-        </tr>
-        <tr>
-            <td>T5</td>
-            <td>-</td><td>-</td><td>A</td><td>-</td><td>-</td>
-            <td>-</td><td>-</td><td>-</td><td>-</td><td>-</td>
-            <td>P</td><td>-</td><td>-</td><td>-</td><td>-</td>
-        </tr>
-        <tr>
-            <td>T6</td>
-            <td>-</td><td>-</td><td>-</td><td>P</td><td>-</td>
-            <td>-</td><td>-</td><td>-</td><td>-</td><td>-</td>
-            <td>-</td><td>R</td><td>-</td><td>-</td><td>-</td>
-        </tr>
-        <tr>
-            <td>T7</td>
-            <td>-</td><td>-</td><td>-</td><td>-</td><td>P</td>
-            <td>-</td><td>-</td><td>-</td><td>-</td><td>-</td>
-            <td>-</td><td>-</td><td>C</td><td>-</td><td>-</td>
-        </tr>
+
+        <tr><td>T1</td><td>A</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr>
+
+        <tr><td>T2</td><td>A</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr>
+
+        <tr><td>T3</td><td>I</td><td>-</td><td>-</td><td>-</td><td>I</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr>
+
+        <tr><td>T4</td><td>A</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>A</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr>
+
+        <tr><td>T5</td><td>C</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>C</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr>
+
+        <tr><td>T6</td><td>C</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>C</td><td>-</td><td>-</td><td>-</td></tr>
+
+        <tr><td>T7</td><td>-</td><td>A</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>A</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>A</td><td>-</td><td>-</td></tr>
+
+        <tr><td>T8</td><td>-</td><td>I</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>I</td><td>I</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr>
+
+        <tr><td>T9</td><td>-</td><td>A</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>A</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr>
+
+        <tr><td>T10</td><td>-</td><td>-</td><td>A</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>A</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr>
+
+        <tr><td>T11</td><td>-</td><td>-</td><td>I</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>I</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr>
+
+        <tr><td>T12</td><td>-</td><td>-</td><td>-</td><td>A</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>A</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr>
+
+        <tr><td>T13</td><td>-</td><td>-</td><td>-</td><td>-</td><td>C</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>C</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr>
+
+        <tr><td>T14</td><td>-</td><td>-</td><td>-</td><td>-</td><td>I</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>I</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr>
+
+        <tr><td>T15</td><td>I</td><td>I</td><td>I</td><td>I</td><td>I</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>I</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr>
+
+        <tr><td>TF1</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>A</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr>
+
+        <tr><td>TF2</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>A</td></tr>
+
+        <tr><td>TF3</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>R</td><td>-</td><td>-</td><td>-</td><td>-</td></tr>
+
+        <tr><td>TF4</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>I</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr>
+
+        <tr><td>TF5</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>R</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr>
+
+        <tr><td>TF6</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>A</td><td>-</td><td>-</td><td>-</td></tr>
+
+        <tr><td>TF7</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>C</td><td>-</td><td>-</td></tr>
+
+        <tr><td>TF8</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>A</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr>
+
+        <tr><td>TF9</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>C</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr>
+
+        <tr><td>TF10</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>A</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr>
+
+        <tr><td>TF11</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>R</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr>
+
+        <tr><td>TF12</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>I</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr>
+
+        <tr><td>TF13</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>C</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr>
+
+        <tr><td>TF14</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>P</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr>
+
+        <tr><td>TF15</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>A</td><td>-</td></tr>
+
     </tbody>
 </table>
