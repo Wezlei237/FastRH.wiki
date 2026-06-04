@@ -197,62 +197,10 @@
         </tr>
     </tbody>
 </table>
-<h2>Matriz de Rastreabilidade</h2>
+<div style="overflow-x:auto;">
 
 <table>
-<thead>
-<tr>
-<th>Teste</th>
-<th>R1</th>
-<th>R2</th>
-<th>R3</th>
-<th>R4</th>
-<th>R5</th>
-<th>F1</th>
-<th>F2</th>
-<th>F3</th>
-<th>F4</th>
-<th>F5</th>
-<th>F6</th>
-<th>F7</th>
-<th>F8</th>
-<th>F9</th>
-<th>F10</th>
-<th>F11</th>
-<th>F12</th>
-<th>F13</th>
-<th>F14</th>
-<th>F15</th>
-</tr>
-</thead>
-
-<tbody>
-
-<tr>
-<td>T1</td>
-<td>A</td><td>-</td><td>-</td><td>-</td><td>-</td>
-<td>-</td><td>-</td><td>-</td><td>-</td><td>-</td>
-<td>-</td><td>-</td><td>-</td><td>-</td><td>-</td>
-<td>-</td><td>-</td><td>-</td><td>-</td><td>-</td>
-</tr>
-
-<tr>
-<td>T2</td>
-<td>A</td><td>-</td><td>-</td><td>-</td><td>-</td>
-<td>-</td><td>-</td><td>-</td><td>-</td><td>-</td>
-<td>-</td><td>-</td><td>-</td><td>-</td><td>-</td>
-<td>-</td><td>-</td><td>-</td><td>-</td><td>-</td>
-</tr>
-
-<tr>
-<td>T3</td>
-<td>I</td><td>-</td><td>-</td><td>-</td><td>I</td>
-<td>-</td><td>-</td><td>-</td><td>-</td><td>-</td>
-<td>-</td><td>-</td><td>-</td><td>-</td><td>-</td>
-<td>-</td><td>-</td><td>-</td><td>-</td><td>-</td>
-</tr>
-
-<!-- Continue com as demais linhas seguindo o mesmo padrão -->
-
-</tbody>
+    ...
 </table>
+
+</div>
