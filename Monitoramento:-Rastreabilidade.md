@@ -200,45 +200,121 @@
     <tbody>
         <tr>
             <td>T1</td>
-            <td>P</td><td>-</td><td>-</td><td>-</td><td>-</td>
-            <td>-</td><td>-</td><td>-</td><td>-</td><td>-</td>
+            <td>A</td><td>-</td><td>-</td><td>-</td><td>-</td>
+            <td>C</td><td>-</td><td>-</td><td>-</td><td>-</td>
             <td>-</td><td>-</td><td>-</td><td>-</td><td>-</td>
         </tr>
+
         <tr>
             <td>T2</td>
-            <td>P</td><td>-</td><td>-</td><td>-</td><td>P</td>
-            <td>-</td><td>-</td><td>-</td><td>-</td><td>-</td>
+            <td>I</td><td>-</td><td>-</td><td>-</td><td>I</td>
+            <td>-</td><td>C</td><td>-</td><td>-</td><td>-</td>
             <td>-</td><td>-</td><td>-</td><td>-</td><td>-</td>
         </tr>
+
         <tr>
             <td>T3</td>
-            <td>-</td><td>P</td><td>-</td><td>-</td><td>-</td>
-            <td>-</td><td>-</td><td>-</td><td>P</td><td>P</td>
+            <td>-</td><td>A</td><td>-</td><td>-</td><td>-</td>
+            <td>-</td><td>-</td><td>-</td><td>A</td><td>I</td>
             <td>-</td><td>-</td><td>-</td><td>-</td><td>-</td>
         </tr>
+
         <tr>
             <td>T4</td>
-            <td>-</td><td>-</td><td>P</td><td>-</td><td>-</td>
+            <td>-</td><td>-</td><td>A</td><td>-</td><td>-</td>
             <td>-</td><td>-</td><td>-</td><td>-</td><td>-</td>
-            <td>P</td><td>-</td><td>-</td><td>-</td><td>-</td>
+            <td>A</td><td>-</td><td>-</td><td>-</td><td>-</td>
         </tr>
+
         <tr>
             <td>T5</td>
-            <td>-</td><td>-</td><td>P</td><td>-</td><td>-</td>
+            <td>-</td><td>-</td><td>I</td><td>-</td><td>-</td>
             <td>-</td><td>-</td><td>-</td><td>-</td><td>-</td>
-            <td>P</td><td>-</td><td>-</td><td>-</td><td>-</td>
+            <td>I</td><td>-</td><td>-</td><td>-</td><td>-</td>
         </tr>
+
         <tr>
             <td>T6</td>
-            <td>-</td><td>-</td><td>-</td><td>P</td><td>-</td>
+            <td>-</td><td>-</td><td>-</td><td>C</td><td>-</td>
             <td>-</td><td>-</td><td>-</td><td>-</td><td>-</td>
-            <td>-</td><td>P</td><td>-</td><td>-</td><td>-</td>
+            <td>-</td><td>C</td><td>-</td><td>-</td><td>-</td>
         </tr>
+
         <tr>
             <td>T7</td>
-            <td>-</td><td>-</td><td>-</td><td>-</td><td>P</td>
+            <td>-</td><td>-</td><td>-</td><td>-</td><td>C</td>
             <td>-</td><td>-</td><td>-</td><td>-</td><td>-</td>
-            <td>-</td><td>-</td><td>P</td><td>-</td><td>-</td>
+            <td>-</td><td>-</td><td>C</td><td>-</td><td>-</td>
+        </tr>
+
+        <tr>
+            <td>TF1</td>
+            <td>-</td><td>-</td><td>-</td><td>-</td><td>-</td>
+            <td>A</td><td>-</td><td>-</td><td>-</td><td>-</td>
+            <td>-</td><td>-</td><td>-</td><td>-</td><td>-</td>
+        </tr>
+
+        <tr>
+            <td>TF2</td>
+            <td>-</td><td>-</td><td>-</td><td>-</td><td>-</td>
+            <td>-</td><td>I</td><td>-</td><td>-</td><td>-</td>
+            <td>-</td><td>-</td><td>-</td><td>-</td><td>-</td>
+        </tr>
+
+        <tr>
+            <td>TF3</td>
+            <td>-</td><td>-</td><td>-</td><td>-</td><td>-</td>
+            <td>-</td><td>-</td><td>R</td><td>-</td><td>-</td>
+            <td>-</td><td>-</td><td>-</td><td>-</td><td>-</td>
+        </tr>
+
+        <tr>
+            <td>TF4</td>
+            <td>-</td><td>-</td><td>-</td><td>-</td><td>-</td>
+            <td>-</td><td>-</td><td>-</td><td>A</td><td>-</td>
+            <td>-</td><td>-</td><td>-</td><td>-</td><td>-</td>
+        </tr>
+
+        <tr>
+            <td>TF5</td>
+            <td>-</td><td>-</td><td>-</td><td>-</td><td>-</td>
+            <td>-</td><td>-</td><td>-</td><td>-</td><td>C</td>
+            <td>-</td><td>-</td><td>-</td><td>-</td><td>-</td>
+        </tr>
+
+        <tr>
+            <td>TF6</td>
+            <td>-</td><td>-</td><td>-</td><td>-</td><td>-</td>
+            <td>-</td><td>-</td><td>-</td><td>-</td><td>-</td>
+            <td>A</td><td>-</td><td>-</td><td>-</td><td>-</td>
+        </tr>
+
+        <tr>
+            <td>TF7</td>
+            <td>-</td><td>-</td><td>-</td><td>-</td><td>-</td>
+            <td>-</td><td>-</td><td>-</td><td>-</td><td>-</td>
+            <td>-</td><td>R</td><td>-</td><td>-</td><td>-</td>
+        </tr>
+
+        <tr>
+            <td>TF8</td>
+            <td>-</td><td>-</td><td>-</td><td>-</td><td>-</td>
+            <td>-</td><td>-</td><td>-</td><td>-</td><td>-</td>
+            <td>-</td><td>-</td><td>I</td><td>-</td><td>-</td>
+        </tr>
+
+        <tr>
+            <td>TF9</td>
+            <td>-</td><td>-</td><td>-</td><td>-</td><td>-</td>
+            <td>-</td><td>-</td><td>-</td><td>-</td><td>-</td>
+            <td>-</td><td>-</td><td>-</td><td>C</td><td>-</td>
+        </tr>
+
+        <tr>
+            <td>TF10</td>
+            <td>-</td><td>-</td><td>-</td><td>-</td><td>-</td>
+            <td>-</td><td>-</td><td>-</td><td>-</td><td>-</td>
+            <td>-</td><td>-</td><td>-</td><td>-</td><td>P</td>
         </tr>
     </tbody>
 </table>
