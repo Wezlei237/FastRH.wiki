@@ -46,3 +46,50 @@ Modo de falha controlado: Operações não ficam registradas.
 Descrição do teste: Importar registros de vários funcionários com nomes semelhantes e validar a associação correta dos dados.
 
 Modo de falha controlado: Dados importados para funcionário errado.
+
+CR9 – Teste de duplicidade de funcionários
+Descrição do teste: Tentar cadastrar funcionários com o mesmo CPF e matrícula verificando se o sistema impede registros duplicados.
+
+Modo de falha controlado: Sistema permite cadastro duplicado de funcionários.
+
+---
+
+CR10 – Teste de exportação de relatórios
+Descrição do teste: Gerar relatórios em diferentes formatos (PDF e Excel) verificando integridade e consistência dos dados exportados.
+
+Modo de falha controlado: Relatórios exportados com dados incorretos ou incompletos.
+
+---
+
+CR11 – Teste de autenticação de usuários
+Descrição do teste: Realizar tentativas de login com credenciais válidas e inválidas verificando o comportamento do sistema.
+
+Modo de falha controlado: Usuários não autorizados conseguem acessar o sistema.
+
+---
+
+CR12 – Teste de recuperação de senha
+Descrição do teste: Solicitar recuperação de senha com e-mails válidos e inválidos verificando o envio correto das instruções.
+
+Modo de falha controlado: Recuperação de senha não funciona corretamente.
+
+---
+
+CR13 – Teste de desempenho na importação
+Descrição do teste: Importar planilhas com grande volume de dados avaliando tempo de processamento e estabilidade do sistema.
+
+Modo de falha controlado: Sistema apresenta lentidão ou falha ao importar grandes volumes de dados.
+
+---
+
+CR14 – Teste de permissões de acesso
+Descrição do teste: Validar diferentes perfis de usuário verificando acesso permitido e bloqueado para funcionalidades administrativas.
+
+Modo de falha controlado: Usuário acessa funcionalidades sem permissão.
+
+---
+
+CR15 – Teste de persistência de dados
+Descrição do teste: Realizar cadastros e alterações verificando se os dados permanecem armazenados após reinicialização do sistema.
+
+Modo de falha controlado: Dados cadastrados não são persistidos corretamente no banco de dados.
