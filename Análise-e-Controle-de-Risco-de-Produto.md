@@ -112,7 +112,7 @@
   </tr>
 </table>
 
-**# Matriz de Risco (Severidade × Ocorrência)**
+<h1>Matriz de Risco (Severidade × Ocorrência)<h1>
 
 Alto Risco (RPN ≥ 150)
 Sistema aceita planilha com estrutura incorreta (160)
