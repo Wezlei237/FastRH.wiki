@@ -182,7 +182,7 @@ Modo de falha controlado: Sistema aceita planilha com estrutura incorreta.
 
 # Teste de API - Implementação de Planilha
 
-`    Open Browser    http://localhost:8080/importacao.html    chrome`
+    `Open Browser    http://localhost:8080/importacao.html    chrome`
     `Sleep    1s`
 
     `Choose File    id=arquivoImportacao    planilha_estrutura_invalida.xlsx`
