@@ -175,11 +175,8 @@ Modo de falha controlado: Sistema aceita planilha com estrutura incorreta.
 #Teste de API - Importação de Planilha
 
 `pm.test("Sistema deve rejeitar planilha com estrutura inválida", function () {`
-
     `// Esperado: erro de validação`
     `pm.expect(pm.response.code).to.eql(400);`
-
     `const response = pm.response.json();`
-
     `pm.expect(response.error).to.include("Estrutura de planilha inválida");`
 `});`
