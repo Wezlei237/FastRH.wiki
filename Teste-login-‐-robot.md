@@ -16,6 +16,8 @@ ${BOTAO_CADASTRAR}     id=btnCadastrar
 ${MENSAGEM}            id=mensagem
 
 *** Test Cases ***
+
+
 CT01 - Deve realizar cadastro com dados válidos
     Informar Nome             João Silva
     Informar Email            joao@email.com
@@ -23,6 +25,12 @@ CT01 - Deve realizar cadastro com dados válidos
     Confirmar Senha           12345678
     Clicar Em Cadastrar
     Validar Mensagem          Cadastro realizado com sucesso
+
+
+
+
+
+
 
 CT02 - Deve validar nome obrigatório
     Informar Nome
@@ -32,6 +40,8 @@ CT02 - Deve validar nome obrigatório
     Clicar Em Cadastrar
     Validar Mensagem          Nome obrigatório
 
+
+
 CT03 - Deve validar email inválido
     Informar Nome             João Silva
     Informar Email            joaoemail.com
@@ -39,6 +49,8 @@ CT03 - Deve validar email inválido
     Confirmar Senha           12345678
     Clicar Em Cadastrar
     Validar Mensagem          Email inválido
+
+
 
 CT04 - Deve validar senha obrigatória
     Informar Nome             João Silva
@@ -48,6 +60,8 @@ CT04 - Deve validar senha obrigatória
     Clicar Em Cadastrar
     Validar Mensagem          Senha obrigatória
 
+
+
 CT05 - Deve validar confirmação de senha
     Informar Nome             João Silva
     Informar Email            joao@email.com
@@ -55,6 +69,8 @@ CT05 - Deve validar confirmação de senha
     Confirmar Senha           87654321
     Clicar Em Cadastrar
     Validar Mensagem          Senhas diferentes
+
+
 
 *** Keywords ***
 Abrir Tela de Cadastro
