@@ -180,11 +180,18 @@ Descrição do teste: Importar planilhas válidas e inválidas verificando a pre
 
 Modo de falha controlado: Sistema aceita planilha com estrutura incorreta.
 
-#Teste de API - Importação de Planilha
+# Teste de API - Implementação de Planilha
 
-`pm.test("Sistema deve rejeitar planilha com estrutura inválida", function () {`
-    `// Esperado: erro de validação`
-    `pm.expect(pm.response.code).to.eql(400);`
-    `const response = pm.response.json();`
-    `pm.expect(response.error).to.include("Estrutura de planilha inválida");`
-`});`
+`    Open Browser    http://localhost:8080/importacao.html    chrome`
+    `Sleep    1s`
+
+    `Choose File    id=arquivoImportacao    planilha_estrutura_invalida.xlsx`
+    `Click Element   id=btnImportar`
+
+    `Sleep    1s`
+
+    `Element Text Should Be    id=mensagemErro    Erro estrutura invalida`
+
+    `Capture Page Screenshot    evidencia_ct04_estrutura_invalida.png`
+    `Close Browser`
+
