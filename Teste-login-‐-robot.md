@@ -1,62 +1,88 @@
 *** Settings ***
 Library    SeleniumLibrary
 
-Suite Setup       Abrir Tela de Login
+Suite Setup       Abrir Tela de Cadastro
 Suite Teardown    Fechar Navegador
 
 *** Variables ***
-${URL}                http://localhost:3000/login
-${BROWSER}            chrome
+${URL}                 http://localhost:3000/cadastro
+${BROWSER}             chrome
 
-${INPUT_EMAIL}        id=email
-${INPUT_SENHA}        id=senha
-${BOTAO_ENTRAR}       id=btnEntrar
-${MENSAGEM}           id=mensagem
+${INPUT_NOME}          id=nome
+${INPUT_EMAIL}         id=email
+${INPUT_SENHA}         id=senha
+${INPUT_CONFIRMAR}     id=confirmarSenha
+${BOTAO_CADASTRAR}     id=btnCadastrar
+${MENSAGEM}            id=mensagem
 
 *** Test Cases ***
-CT01 - Deve realizar login com dados válidos
-Informar Email    [[usuario@fastrh.com](mailto:usuario@fastrh.com)](mailto:usuario@fastrh.com)
-Informar Senha    123456
-Clicar Em Entrar
-Validar Mensagem    Login realizado com sucesso
+CT01 - Deve realizar cadastro com dados válidos
+    Informar Nome             João Silva
+    Informar Email            joao@email.com
+    Informar Senha            12345678
+    Confirmar Senha           12345678
+    Clicar Em Cadastrar
+    Validar Mensagem          Cadastro realizado com sucesso
 
-CT02 - Deve validar email obrigatório
-Informar Email
-Informar Senha    123456
-Clicar Em Entrar
-Validar Mensagem    Email obrigatório
+CT02 - Deve validar nome obrigatório
+    Informar Nome
+    Informar Email            joao@email.com
+    Informar Senha            12345678
+    Confirmar Senha           12345678
+    Clicar Em Cadastrar
+    Validar Mensagem          Nome obrigatório
 
-CT03 - Deve validar senha obrigatória
-Informar Email    [[usuario@fastrh.com](mailto:usuario@fastrh.com)](mailto:usuario@fastrh.com)
-Informar Senha
-Clicar Em Entrar
-Validar Mensagem    Senha obrigatória
+CT03 - Deve validar email inválido
+    Informar Nome             João Silva
+    Informar Email            joaoemail.com
+    Informar Senha            12345678
+    Confirmar Senha           12345678
+    Clicar Em Cadastrar
+    Validar Mensagem          Email inválido
 
-CT04 - Deve validar credenciais inválidas
-Informar Email    [[usuario@fastrh.com](mailto:usuario@fastrh.com)](mailto:usuario@fastrh.com)
-Informar Senha    senhaErrada
-Clicar Em Entrar
-Validar Mensagem    Credenciais inválidas
+CT04 - Deve validar senha obrigatória
+    Informar Nome             João Silva
+    Informar Email            joao@email.com
+    Informar Senha
+    Confirmar Senha
+    Clicar Em Cadastrar
+    Validar Mensagem          Senha obrigatória
+
+CT05 - Deve validar confirmação de senha
+    Informar Nome             João Silva
+    Informar Email            joao@email.com
+    Informar Senha            12345678
+    Confirmar Senha           87654321
+    Clicar Em Cadastrar
+    Validar Mensagem          Senhas diferentes
 
 *** Keywords ***
-Abrir Tela de Login
-Open Browser    ${URL}    ${BROWSER}
-Maximize Browser Window
+Abrir Tela de Cadastro
+    Open Browser    ${URL}    ${BROWSER}
+    Maximize Browser Window
+
+Informar Nome
+    [Arguments]    ${nome}=${EMPTY}
+    Input Text     ${INPUT_NOME}    ${nome}
 
 Informar Email
-[Arguments]    ${email}=${EMPTY}
-Input Text    ${INPUT_EMAIL}    ${email}
+    [Arguments]    ${email}=${EMPTY}
+    Input Text     ${INPUT_EMAIL}    ${email}
 
 Informar Senha
-[Arguments]    ${senha}=${EMPTY}
-Input Password    ${INPUT_SENHA}    ${senha}
+    [Arguments]    ${senha}=${EMPTY}
+    Input Password    ${INPUT_SENHA}    ${senha}
 
-Clicar Em Entrar
-Click Button    ${BOTAO_ENTRAR}
+Confirmar Senha
+    [Arguments]    ${confirmacao}=${EMPTY}
+    Input Password    ${INPUT_CONFIRMAR}    ${confirmacao}
+
+Clicar Em Cadastrar
+    Click Button    ${BOTAO_CADASTRAR}
 
 Validar Mensagem
-[Arguments]    ${mensagem}
-Element Text Should Be    ${MENSAGEM}    ${mensagem}
+    [Arguments]    ${mensagem}
+    Element Text Should Be    ${MENSAGEM}    ${mensagem}
 
 Fechar Navegador
-Close Browser
+    Close Browser
