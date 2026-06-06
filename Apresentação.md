@@ -133,7 +133,7 @@ Dado que o usuário está na página de importação Quando ele selecionar um ar
     <th>5</th>
   </tr>
   <tr>
-    <th>10</th>
+    <th>2</th>
     <th>-</th>
     <th>-</th>
     <th>-</th>
@@ -141,7 +141,7 @@ Dado que o usuário está na página de importação Quando ele selecionar um ar
     <th>-</th>
   </tr>
   <tr>
-    <th>9</th>
+    <th>3</th>
     <th>-</th>
     <th>-</th>
     <th>-</th>
@@ -149,7 +149,7 @@ Dado que o usuário está na página de importação Quando ele selecionar um ar
     <th>-</th>
   </tr>
   <tr>
-    <th>8</th>
+    <th>4</th>
     <th>-</th>
     <th>-</th>
     <th>-</th>
@@ -157,7 +157,7 @@ Dado que o usuário está na página de importação Quando ele selecionar um ar
     <th>-</th>
   </tr>
   <tr>
-    <th>7</th>
+    <th>5</th>
     <th>-</th>
     <th>-</th>
     <th>-</th>
