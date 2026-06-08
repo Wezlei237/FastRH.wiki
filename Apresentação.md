@@ -131,9 +131,19 @@ Dado que o usuário está na página de importação Quando ele selecionar um ar
     <th>3</th>
     <th>4</th>
     <th>5</th>
+    <th>6</th>
+    <th>7</th>
+    <th>8</th>
+    <th>9</th>
+    <th>10</th>
   </tr>
 <tr>
     <th>1</th>
+    <th>-</th>
+    <th>-</th>
+    <th>-</th>
+    <th>-</th>
+    <th>-</th>
     <th>-</th>
     <th>-</th>
     <th>-</th>
@@ -143,7 +153,12 @@ Dado que o usuário está na página de importação Quando ele selecionar um ar
   <tr>
     <th>2</th>
     <th>-</th>
-    <th>F10</th>
+    <th>-</th>
+    <th>-</th>
+    <th>-</th>
+    <th>-</th>
+    <th>-</th>
+    <th>-</th>
     <th>-</th>
     <th>-</th>
     <th>-</th>
@@ -155,19 +170,99 @@ Dado que o usuário está na página de importação Quando ele selecionar um ar
     <th>-</th>
     <th>-</th>
     <th>-</th>
+    <th>-</th>
+    <th>-</th>
+    <th>-</th>
+    <th>-</th>
+    <th>-</th>
   </tr>
   <tr>
     <th>4</th>
-    <th>F6,F9</th>
-    <th>F1,F5</th>
+    <th>-</th>
+    <th>-</th>
+    <th>-</th>
+    <th>-</th>
+    <th>-</th>
+    <th>-</th>
+    <th>-</th>
     <th>-</th>
     <th>-</th>
     <th>-</th>
   </tr>
   <tr>
     <th>5</th>
-    <th>F8</th>
-    <th>F2,F3,F4,F7,F8</th>
+    <th>-</th>
+    <th>-</th>
+    <th>-</th>
+    <th>-</th>
+    <th>-</th>
+    <th>-</th>
+    <th>-</th>
+    <th>-</th>
+    <th>-</th>
+    <th>-</th>
+  </tr>
+  <tr>
+    <th>6</th>
+    <th>-</th>
+    <th>-</th>
+    <th>-</th>
+    <th>-</th>
+    <th>-</th>
+    <th>-</th>
+    <th>-</th>
+    <th>-</th>
+    <th>-</th>
+    <th>-</th>
+  </tr>
+  <tr>
+    <th>7</th>
+    <th>-</th>
+    <th>-</th>
+    <th>-</th>
+    <th>F10</th>
+    <th>-</th>
+    <th>-</th>
+    <th>-</th>
+    <th>-</th>
+    <th>-</th>
+    <th>-</th>
+  </tr>
+  <tr>
+    <th>8</th>
+    <th>-</th>
+    <th>-</th>
+    <th>F6,F9</th>
+    <th>F5</th>
+    <th>F1</th>
+    <th>-</th>
+    <th>-</th>
+    <th>-</th>
+    <th>-</th>
+    <th>-</th>
+  </tr>
+  <tr>
+    <th>9</th>
+    <th>-</th>
+    <th>-</th>
+    <th>F2,F4</th>
+    <th>F7,F8</th>
+    <th>-</th>
+    <th>-</th>
+    <th>-</th>
+    <th>-</th>
+    <th>-</th>
+    <th>-</th>
+  </tr>
+  <tr>
+    <th>10</th>
+    <th>-</th>
+    <th>-</th>
+    <th>-</th>
+    <th>F3</th>
+    <th>-</th>
+    <th>-</th>
+    <th>-</th>
     <th>-</th>
     <th>-</th>
     <th>-</th>
