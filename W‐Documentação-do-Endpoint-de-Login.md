@@ -1,10 +1,36 @@
 <html>
 <body>
-<!--StartFragment--><h2><span>Endpoint</span></h2><p class="isSelectedEnd"><span>POST /login</span></p><h2><span>Descrição</span></h2><p class="isSelectedEnd"><span>Este endpoint é responsável por autenticar usuários cadastrados no sistema, validando suas credenciais e permitindo o acesso às funcionalidades protegidas.</span></p><h2><span>Parâmetros da Requisição</span></h2>
-Campo | Tipo | Obrigatório | Descrição
--- | -- | -- | --
-email | String | Sim | E-mail do usuário
-senha | String | Sim | Senha cadastrada
+<!--StartFragment-->
+<h2><span>Endpoint</span></h2>
+<p class="isSelectedEnd"><span>POST /login</span></p>
+<h2><span>Descrição</span></h2>
+<p class="isSelectedEnd"><span>Este endpoint é responsável por autenticar usuários cadastrados no sistema, validando suas credenciais e permitindo o acesso às funcionalidades protegidas.</span></p>
+<h2><span>Parâmetros da Requisição</span></h2>
+
+<table border="1">
+    <thead>
+        <tr>
+            <th>Campo</th>
+            <th>Tipo</th>
+            <th>Obrigatório</th>
+            <th>Descrição</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>email</td>
+            <td>String</td>
+            <td>Sim</td>
+            <td>E-mail do usuário</td>
+        </tr>
+        <tr>
+            <td>senha</td>
+            <td>String</td>
+            <td>Sim</td>
+            <td>Senha cadastrada</td>
+        </tr>
+    </tbody>
+</table>
 
 <h2><span>Exemplo de Requisição</span></h2><pre dir="ltr"><code dir="ltr"><span>{
   "email": "usuario@fastrh.com",
