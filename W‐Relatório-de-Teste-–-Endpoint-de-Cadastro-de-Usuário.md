@@ -1,7 +1,6 @@
 <html>
 <body>
 <!--StartFragment--><h2><span>Informações Gerais</span></h2><p class="isSelectedEnd"><strong><span>Endpoint Testado:</span></strong><span> POST /cadastro</span></p><p class="isSelectedEnd"><strong><span>Técnica de Teste:</span></strong><span> Análise de Valor Limite</span></p><p class="isSelectedEnd"><strong><span>Ferramenta Utilizada:</span></strong><span> Postman</span></p><p class="isSelectedEnd"><strong><span>Data da Execução:</span></strong><span> 04/06/2026</span></p><h2><span>Casos de Teste Executados</span></h2>
-<h3>Casos de Teste Executados</h3>
 
 <table border="1">
     <thead>
