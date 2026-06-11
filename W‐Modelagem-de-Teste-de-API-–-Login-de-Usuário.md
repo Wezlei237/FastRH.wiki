@@ -1,12 +1,45 @@
 <html>
 <body>
-<!--StartFragment--><h2><span>Endpoint</span></h2><p class="isSelectedEnd"><span>POST /login</span></p><h2><span>Técnica Utilizada</span></h2><p class="isSelectedEnd"><span>Particionamento de Equivalência</span></p><h2><span>Partições de Equivalência</span></h2>
-Índice | Partição | Resultado Esperado
--- | -- | --
-P1 | E-mail inválido | Retornar erro de validação
-P2 | E-mail válido e senha incorreta | Credenciais inválidas
-P3 | E-mail inexistente | Usuário não encontrado
-P4 | E-mail e senha válidos | Login realizado com sucesso
+<!--StartFragment-->
+<h2><span>Endpoint</span></h2>
+<p class="isSelectedEnd"><span>POST /login</span></p>
+<h2><span>Técnica Utilizada</span></h2>
+<p class="isSelectedEnd">
+<span>Particionamento de Equivalência</span>
+</p>
+<h2><span>Partições de Equivalência</span></h2>
+
+<table border="1">
+    <thead>
+        <tr>
+            <th>Índice</th>
+            <th>Partição</th>
+            <th>Resultado Esperado</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>P1</td>
+            <td>E-mail inválido</td>
+            <td>Retornar erro de validação</td>
+        </tr>
+        <tr>
+            <td>P2</td>
+            <td>E-mail válido e senha incorreta</td>
+            <td>Credenciais inválidas</td>
+        </tr>
+        <tr>
+            <td>P3</td>
+            <td>E-mail inexistente</td>
+            <td>Usuário não encontrado</td>
+        </tr>
+        <tr>
+            <td>P4</td>
+            <td>E-mail e senha válidos</td>
+            <td>Login realizado com sucesso</td>
+        </tr>
+    </tbody>
+</table>
 
 <h2><span>Casos de Teste</span></h2><h3><span>CT01 – E-mail inválido</span></h3><pre dir="ltr"><code dir="ltr"><span>{
   "email": "usuarioteste.com",
