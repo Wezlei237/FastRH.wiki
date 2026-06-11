@@ -44,11 +44,39 @@ Técnica Utilizada
 Particionamento de Equivalência
 
 Partições de Equivalência
-ID	Partição	Resultado Esperado
-P1	Campo e-mail vazio	Exibir mensagem de campo obrigatório
-P2	E-mail em formato inválido	Exibir mensagem de e-mail inválido
-P3	E-mail não cadastrado	Exibir mensagem de usuário não encontrado
-P4	E-mail válido e cadastrado	Enviar link de recuperação
+<h3>Partições de Equivalência</h3>
+
+<table border="1">
+    <thead>
+        <tr>
+            <th>ID</th>
+            <th>Partição</th>
+            <th>Resultado Esperado</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>P1</td>
+            <td>Campo e-mail vazio</td>
+            <td>Exibir mensagem de campo obrigatório</td>
+        </tr>
+        <tr>
+            <td>P2</td>
+            <td>E-mail em formato inválido</td>
+            <td>Exibir mensagem de e-mail inválido</td>
+        </tr>
+        <tr>
+            <td>P3</td>
+            <td>E-mail não cadastrado</td>
+            <td>Exibir mensagem de usuário não encontrado</td>
+        </tr>
+        <tr>
+            <td>P4</td>
+            <td>E-mail válido e cadastrado</td>
+            <td>Enviar link de recuperação</td>
+        </tr>
+    </tbody>
+</table>
 Casos de Teste
 CT01 – Campo vazio
 
