@@ -43,12 +43,39 @@ Técnica Utilizada
 
 Particionamento de Equivalência
 
-Partições de Equivalência
-Índice	Condição	Resultado Esperado
-P1	Campos vazios	Exibir mensagem de erro
-P2	E-mail inválido	Exibir mensagem de e-mail inválido
-P3	E-mail válido e senha incorreta	Exibir mensagem de credenciais inválidas
-P4	E-mail e senha válidos	Realizar login com sucesso
+<h3>Partições de Equivalência</h3>
+
+<table border="1">
+    <thead>
+        <tr>
+            <th>Índice</th>
+            <th>Condição</th>
+            <th>Resultado Esperado</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>P1</td>
+            <td>Campos vazios</td>
+            <td>Exibir mensagem de erro</td>
+        </tr>
+        <tr>
+            <td>P2</td>
+            <td>E-mail inválido</td>
+            <td>Exibir mensagem de e-mail inválido</td>
+        </tr>
+        <tr>
+            <td>P3</td>
+            <td>E-mail válido e senha incorreta</td>
+            <td>Exibir mensagem de credenciais inválidas</td>
+        </tr>
+        <tr>
+            <td>P4</td>
+            <td>E-mail e senha válidos</td>
+            <td>Realizar login com sucesso</td>
+        </tr>
+    </tbody>
+</table>
 Casos de Teste
 CT01 – Campos vazios
 
