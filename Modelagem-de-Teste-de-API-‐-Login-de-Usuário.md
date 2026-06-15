@@ -1,49 +1,59 @@
-Endpoint
+## Tela
 
-POST /login
+Login de Usuário
 
-Técnica Utilizada
+## Técnica Utilizada
 
 Particionamento de Equivalência
 
-Partições de Equivalência
+## Partições de Equivalência
 
-Índice | Partição | Descrição | Resultado Esperado
-P1 | Email inválido | Email em formato incorreto | Email inválido
-P2 | Senha incorreta | Senha diferente da cadastrada | Credenciais inválidas
-P3 | Credenciais válidas | Email e senha corretos | Login realizado com sucesso
+| Índice | Partição | Descrição | Resultado Esperado |
+|---------|-----------|------------|-------------------|
+| P1 | Campos vazios | Usuário não preenche email e senha | Exibir mensagem de campos obrigatórios |
+| P2 | Credenciais inválidas | Email ou senha incorretos | Exibir mensagem de erro de autenticação |
+| P3 | Credenciais válidas | Email e senha corretos | Redirecionar para a página inicial |
 
-Casos de Teste
+## Casos de Teste
 
-CT01 - Partição P1: Email inválido
+### CT01 - Campos vazios
 
-{
-"email": "usuariofastrh.com",
-"senha": "123456"
-}
+**Passos:**
 
-Resultado esperado:
+1. Acessar a tela de login.
+2. Deixar os campos email e senha vazios.
+3. Clicar no botão **"Entrar"**.
 
-Email inválido
+**Resultado esperado:**
 
-CT02 - Partição P2: Senha incorreta
+O sistema deve exibir mensagem informando que os campos são obrigatórios.
 
-{
-"email": "[[usuario@fastrh.com](mailto:usuario@fastrh.com)](mailto:usuario@fastrh.com)",
-"senha": "senhaErrada"
-}
+---
 
-Resultado esperado:
+### CT02 - Credenciais inválidas
 
-Credenciais inválidas
+**Passos:**
 
-CT03 - Partição P3: Credenciais válidas
+1. Acessar a tela de login.
+2. Informar um email válido.
+3. Informar uma senha incorreta.
+4. Clicar no botão **"Entrar"**.
 
-{
-"email": "[[usuario@fastrh.com](mailto:usuario@fastrh.com)](mailto:usuario@fastrh.com)",
-"senha": "123456"
-}
+**Resultado esperado:**
 
-Resultado esperado:
+O sistema deve exibir mensagem de credenciais inválidas.
 
-Login realizado com sucesso
+---
+
+### CT03 - Credenciais válidas
+
+**Passos:**
+
+1. Acessar a tela de login.
+2. Informar um email válido.
+3. Informar uma senha correta.
+4. Clicar no botão **"Entrar"**.
+
+**Resultado esperado:**
+
+O sistema deve autenticar o usuário e redirecioná-lo para a página inicial do sistema.
