@@ -1,11 +1,36 @@
-<html>
-<body>
-<!--StartFragment--><html><head></head><body><h1>Modelagem Teste UI — Cadastro de Vaga</h1><h2>Técnica</h2><p>Valor de Borda</p>
-Entrada | Resultado
--- | --
-2 caracteres | Erro
-3 caracteres | Sucesso
+## Modelagem de Teste UI — Cadastro de Vaga
 
-</body></html><!--EndFragment-->
-</body>
-</html>
+### Técnica Utilizada
+
+Análise de Valor de Borda
+
+### Valores de Borda
+
+| Entrada | Resultado Esperado |
+|----------|-------------------|
+| 2 caracteres | Erro |
+| 3 caracteres | Sucesso |
+
+### Casos de Teste
+
+#### CT01 — Título com 2 caracteres
+
+| Campo | Valor |
+|---------|---------|
+| Título | TI |
+
+**Resultado esperado:**
+
+- O sistema deve exibir mensagem de erro informando que o título não atende ao tamanho mínimo.
+
+---
+
+#### CT02 — Título com 3 caracteres
+
+| Campo | Valor |
+|---------|---------|
+| Título | TIC |
+
+**Resultado esperado:**
+
+- O sistema deve permitir o cadastro da vaga com sucesso.
