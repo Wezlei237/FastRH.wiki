@@ -1,57 +1,64 @@
-Interface
+## Interface
 
 Tela de Login
 
-Técnica Utilizada
+## Técnica Utilizada
 
 Tabela de Decisão
 
-Tabela de Decisão
+## Tabela de Decisão
 
-Condição / Regra | CT01 | CT02 | CT03 | CT04
-R1 - Email preenchido | S | N | S | S
-R2 - Senha preenchida | S | S | N | S
-R3 - Credenciais válidas | S | N | N | N
-Resultado esperado | Login realizado | Email obrigatório | Senha obrigatória | Credenciais inválidas
+| Condição / Regra | CT01 | CT02 | CT03 | CT04 |
+|------------------|------|------|------|------|
+| R1 - Email preenchido | S | N | S | S |
+| R2 - Senha preenchida | S | S | N | S |
+| R3 - Credenciais válidas | S | N | N | N |
+| **Resultado esperado** | Login realizado | Email obrigatório | Senha obrigatória | Credenciais inválidas |
 
-Casos de Teste Derivados da Tabela de Decisão
+## Casos de Teste Derivados da Tabela de Decisão
 
-CT01 - Login com dados válidos
+### CT01 - Login com dados válidos
 
-Campo | Valor
-Email | [[usuario@fastrh.com](mailto:usuario@fastrh.com)](mailto:usuario@fastrh.com)
-Senha | 123456
+| Campo | Valor |
+|---------|---------|
+| Email | usuario@fastrh.com |
+| Senha | 123456 |
 
-Resultado esperado:
+**Resultado esperado:**
+- Login realizado com sucesso.
 
-Login realizado com sucesso.
+---
 
-CT02 - Validação de email obrigatório
+### CT02 - Validação de email obrigatório
 
-Campo | Valor
-Email | (vazio)
-Senha | 123456
+| Campo | Valor |
+|---------|---------|
+| Email | (vazio) |
+| Senha | 123456 |
 
-Resultado esperado:
+**Resultado esperado:**
+- Email obrigatório.
 
-Email obrigatório.
+---
 
-CT03 - Validação de senha obrigatória
+### CT03 - Validação de senha obrigatória
 
-Campo | Valor
-Email | [[usuario@fastrh.com](mailto:usuario@fastrh.com)](mailto:usuario@fastrh.com)
-Senha | (vazio)
+| Campo | Valor |
+|---------|---------|
+| Email | usuario@fastrh.com |
+| Senha | (vazio) |
 
-Resultado esperado:
+**Resultado esperado:**
+- Senha obrigatória.
 
-Senha obrigatória.
+---
 
-CT04 - Validação de credenciais inválidas
+### CT04 - Validação de credenciais inválidas
 
-Campo | Valor
-Email | [[usuario@fastrh.com](mailto:usuario@fastrh.com)](mailto:usuario@fastrh.com)
-Senha | senhaErrada
+| Campo | Valor |
+|---------|---------|
+| Email | usuario@fastrh.com |
+| Senha | senhaErrada |
 
-Resultado esperado:
-
-Credenciais inválidas.
+**Resultado esperado:**
+- Credenciais inválidas.
